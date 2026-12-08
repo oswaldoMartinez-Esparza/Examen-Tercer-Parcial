@@ -5,6 +5,7 @@ import { Carousel } from './components/organisms/Carousel'
 import { Footer } from './components/organisms/Footer'
 import { Header } from './components/organisms/Header'
 import { ProductContainer } from './features/products/components/ProductContainer'
+import { OffersSection } from './features/offers/components/OffersSection'
 import { getProducts } from './features/products/services/products.service'
 import type { ProductsResponse } from './features/products/types'
 
@@ -81,6 +82,8 @@ function App() {
           isLoading={isLoading}
           onPageChange={changePage}
         />
+
+        <OffersSection />
       </main>
       <Footer />
     </div>
